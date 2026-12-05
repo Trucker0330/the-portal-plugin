@@ -24,5 +24,8 @@
       "type": "http",
       "url": "https://theportalconnect.com/mcp"
     }
-  }
+  },
+  "supportUrl": "https://theportalconnect.com/help.html",
+  "documentationUrl": "https://theportalconnect.com/connect-claude.html",
+  "termsOfServiceUrl": "https://theportalconnect.com/terms.html"
 }
