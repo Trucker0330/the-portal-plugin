@@ -32,7 +32,9 @@ Fill in your brand profile in The Portal (what you do, who your customers are, y
 
 - **Skills:** six instruction files (the `skills` folder). They contain no code and run nothing on your computer.
 - **Connector:** one remote MCP connector, `https://theportalconnect.com/mcp`, run by EchoLink Solutions LLC. It works only after you sign in to your Portal account and allow access, and you can disconnect it at any time.
-- Nothing else: no hooks, no scripts, no other servers or tracking.
+- Nothing else in the plugin itself: no hooks, no scripts, no other servers.
+
+The Portal publishes to the social accounts you connect (Facebook, Instagram, X and others), so posts that go out, and replies that are sent, are public on those platforms. The Portal also counts clicks on links in your posts and, if you add its site code to your website, visits to your website; Claude can read those totals.
 
 ### What Claude can do in your Portal account through the connector
 
