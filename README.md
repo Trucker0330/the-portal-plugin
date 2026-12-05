@@ -4,7 +4,7 @@
 
 **Posts Claude creates are saved as drafts, and drafts are not published until you tap Approve in The Portal.** Two settings in The Portal, both off unless you switch them on, change that:
 
-- **Auto-approve** (Studio, per business): videos Claude makes are scheduled to post without waiting for your approval.
+- **Auto-approve Claude's posts and videos** (Studio → Settings, per business, needs the marketing add-on): posts and videos Claude creates for that business are scheduled to go out without waiting for your approval. Posts Claude edits still go back to draft.
 - **Automatic replies** (Replies, per business): suggested replies to comments that aren't flagged for you are sent a few minutes later without you pressing Send.
 
 ## What you can ask
@@ -40,14 +40,14 @@ Fill in your brand profile in The Portal (what you do, who your customers are, y
 
 **Write:**
 
-- create posts as drafts;
+- create posts (drafts, unless you turned on auto-approve for that business);
 - edit a draft or upcoming post (any edit sends it back to draft for your approval);
 - delete a draft or cancel an upcoming post;
 - save or update a brand profile;
 - add photos or videos to your library from a web link;
 - add posts to the Post Bank (they wait for your approval);
 - save suggested replies to comments (they wait for you to press Send, unless you turned on automatic replies);
-- make short photo videos with music (posted as drafts, unless you turned on auto-approve for that business);
+- make short photo videos with background music from The Portal's own music library (drafts, unless you turned on auto-approve for that business);
 - if you have the Ads add-on: suggest an ad plan (it waits for your approval) and pause a running ad.
 
 **Never:** read or receive your social media passwords, publish a draft you haven't approved (apart from the two settings above), launch ads or change ad budgets, or move money.

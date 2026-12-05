@@ -34,4 +34,4 @@ For a holiday with no offer, use just the day-before and day-of posts.
 - Add an X version under 280 characters when the brand posts to X.
 - Save the whole sequence with `create_draft_posts` at sensible local times.
 
-Then show the sequence as a short table and tell the person to approve the posts in The Portal → Posts or Calendar. Offer a reel for the day-of post with the make-reel skill.
+Then show the sequence as a short table and tell the person to approve the drafts in The Portal → Posts or Calendar (if any came back "scheduled" because auto-approve is on, say they will go out on their own). Offer a reel for the day-of post with the make-reel skill.

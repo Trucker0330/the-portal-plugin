@@ -1,8 +1,8 @@
 {
   "name": "the-portal-connect",
   "displayName": "The Portal",
-  "version": "1.0.1",
-  "description": "Plan, write and schedule social media posts for your small business in The Portal (theportalconnect.com): a week of posts in your brand's voice, an Auto-Queue Post Bank, growth reports, suggested comment replies and short photo reels. Posts Claude creates are saved as drafts for your approval, unless you turn on auto-approve or automatic replies in The Portal.",
+  "version": "1.0.2",
+  "description": "Plan, write and schedule social media posts for your small business in The Portal (theportalconnect.com): a week of posts in your brand's voice, an Auto-Queue Post Bank, growth reports, suggested comment replies and short photo reels. Posts and videos Claude creates are saved as drafts for your approval, unless you turn on auto-approve; comment replies wait for you to press Send, unless you turn on automatic replies.",
   "author": {
     "name": "EchoLink Solutions LLC",
     "url": "https://theportalconnect.com"

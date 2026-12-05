@@ -39,4 +39,4 @@ If a video fails, read its error in `list_videos`. When a finished video needs r
 
 ## 5. Hand it back
 
-Tell the person the reel is a draft: they can watch it and tap **Approve** in The Portal → Posts or Calendar. Mention the posting time and accounts.
+`list_videos` shows whether video posts auto-approve. If not, tell the person the reel is a draft: they can watch it and tap **Approve** in The Portal → Posts or Calendar. If auto-approve is on, tell them it is scheduled and will go out on its own unless they edit or cancel it. Mention the posting time and accounts.

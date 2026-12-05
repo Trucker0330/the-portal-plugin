@@ -5,7 +5,7 @@ description: Plan and draft a week (or any stretch) of social media posts for a 
 
 # Plan a week of posts in The Portal
 
-The goal is a balanced, on-brand week of posts saved as drafts the owner can approve in one sitting. Nothing publishes until they approve it.
+The goal is a balanced, on-brand week of posts saved as drafts the owner can approve in one sitting. Drafts don't publish until the owner approves them. If the brand has auto-approve turned on (Studio → Settings), posts you create are scheduled straight away: the result shows status "scheduled". Check before saving, and tell the owner which posts will go out on their own.
 
 ## 1. Learn the business first
 
@@ -53,4 +53,4 @@ Create the posts with `create_draft_posts` (one call for the whole set), each wi
 
 ## 6. Hand it back
 
-Show a short table: day and time, accounts, first line of each post. Then tell the person to open The Portal → Posts or Calendar and tap **Approve** on the ones they like; anything they don't approve never goes out. Offer to change any post.
+Show a short table: day and time, accounts, first line of each post. Then tell the person to open The Portal → Posts or Calendar and tap **Approve** on the ones they like; a draft they don't approve never goes out. If any came back "scheduled" (auto-approve is on), say so: those go out at their time unless the owner edits or cancels them. Offer to change any post.
