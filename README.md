@@ -2,7 +2,10 @@
 
 [The Portal](https://theportalconnect.com) is a social media scheduler for small businesses: write a post once and it goes out to Facebook, Instagram, X, Threads, Bluesky, Telegram, Discord, Mastodon and more, from one calendar. This plugin connects Claude to your Portal account and teaches it how to do the everyday social media jobs a busy owner doesn't have time for.
 
-**Every post Claude writes is saved as a draft. Nothing is published until you tap Approve in The Portal.**
+**Posts Claude creates are saved as drafts, and drafts are not published until you tap Approve in The Portal.** Two settings in The Portal, both off unless you switch them on, change that:
+
+- **Auto-approve** (Studio, per business): videos Claude makes are scheduled to post without waiting for your approval.
+- **Automatic replies** (Replies, per business): suggested replies to comments that aren't flagged for you are sent a few minutes later without you pressing Send.
 
 ## What you can ask
 
@@ -28,8 +31,26 @@ Fill in your brand profile in The Portal (what you do, who your customers are, y
 ## What this plugin contains and sends
 
 - **Skills:** six instruction files (the `skills` folder). They contain no code and run nothing on your computer.
-- **Connector:** one remote MCP connector, `https://theportalconnect.com/mcp`, run by EchoLink Solutions LLC. Through it, and only after you sign in and allow access, Claude can read your Portal account (brands, brand profiles, connected accounts, posts, library, growth numbers, comments) and save drafts, Post Bank posts, suggested replies and Studio videos to it. The connector never receives your social media passwords.
+- **Connector:** one remote MCP connector, `https://theportalconnect.com/mcp`, run by EchoLink Solutions LLC. It works only after you sign in to your Portal account and allow access, and you can disconnect it at any time.
 - Nothing else: no hooks, no scripts, no other servers or tracking.
+
+### What Claude can do in your Portal account through the connector
+
+**Read:** your businesses (brands) and brand profiles, the names of your connected social accounts and their posting rules, your posts and calendar, your photo and video library, growth numbers (followers, link clicks, website visits), your Auto-Queue and Post Bank, comments waiting for a reply on your Facebook and Instagram posts (including the commenter's display name), and, if you have the Ads add-on, ad and post results.
+
+**Write:**
+
+- create posts as drafts;
+- edit a draft or upcoming post (any edit sends it back to draft for your approval);
+- delete a draft or cancel an upcoming post;
+- save or update a brand profile;
+- add photos or videos to your library from a web link;
+- add posts to the Post Bank (they wait for your approval);
+- save suggested replies to comments (they wait for you to press Send, unless you turned on automatic replies);
+- make short photo videos with music (posted as drafts, unless you turned on auto-approve for that business);
+- if you have the Ads add-on: suggest an ad plan (it waits for your approval) and pause a running ad.
+
+**Never:** read or receive your social media passwords, publish a draft you haven't approved (apart from the two settings above), launch ads or change ad budgets, or move money.
 
 Data handling is described in The Portal's [privacy policy](https://theportalconnect.com/privacy.html) and [terms](https://theportalconnect.com/terms.html).
 
