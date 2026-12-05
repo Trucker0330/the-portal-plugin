@@ -1,0 +1,28 @@
+{
+  "name": "the-portal-connect",
+  "displayName": "The Portal",
+  "version": "1.0.0",
+  "description": "Plan, write and schedule social media posts for your small business in The Portal (theportalconnect.com): a week of posts in your brand's voice, an Auto-Queue Post Bank, growth reports, comment replies and short reels. Every post waits for your approval.",
+  "author": {
+    "name": "EchoLink Solutions LLC",
+    "url": "https://theportalconnect.com"
+  },
+  "homepage": "https://theportalconnect.com",
+  "repository": "https://github.com/Trucker0330/the-portal-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "scheduling",
+    "small business",
+    "marketing",
+    "instagram",
+    "facebook"
+  ],
+  "privacyPolicyUrl": "https://theportalconnect.com/privacy.html",
+  "mcpServers": {
+    "the-portal": {
+      "type": "http",
+      "url": "https://theportalconnect.com/mcp"
+    }
+  }
+}
